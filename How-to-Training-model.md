@@ -61,26 +61,6 @@ python dataset_tool.py \
 
 # 2. Model Training
 
-## 2.1 Quick Training Test
-
-Use the following command to verify that the training configuration works correctly:
-
-```bash
-python train.py \
-    --outdir=training-runs \
-    --cfg=stylegan3-t \
-    --data=my_dataset.zip \
-    --gpus=1 \
-    --batch=4 \
-    --gamma=8.2 \
-    --kimg=1 \
-    --metrics=None
-```
-
-## 2.2 Full Training
-
-For full model training:
-
 ```bash
 python train.py \
     --outdir=training-runs \
@@ -107,39 +87,13 @@ import torch
 torch.cuda.empty_cache()
 ```
 
-Check running Python processes:
+Terminate a specific Python processes:
 
 ```bash
-ps aux | grep python
+kill -9 python
 ```
 
-Terminate a specific process:
-
-```bash
-kill -9 22636
-```
-
-Replace `22636` with the actual process ID (PID).
-
-## 2.4 Resume Training from a Previous Checkpoint
-
-To continue training from an existing checkpoint:
-
-```bash
-python train.py \
-    --outdir=training-runs \
-    --cfg=stylegan3-t \
-    --data=my_dataset.zip \
-    --gpus=1 \
-    --batch=16 \
-    --gamma=8.2 \
-    --resume=training-runs/00016-stylegan3-t-my_dataset-gpus1-batch16-gamma8.2/network-snapshot-000280.pkl \
-    --kimg=1000 \
-    --metrics=None \
-    --snap=1
-```
-
-## 2.5 Calculate Metrics
+## 2.4 Calculate Metrics
 
 ### FID
 
@@ -181,18 +135,3 @@ python gen_images.py \
 ```
 
 The generated images will be saved in the `out` directory.
-
-## 3.2 Generate a Video
-
-Generate an interpolation video using a trained checkpoint:
-
-```bash
-python gen_video.py \
-    --output=lerp.mp4 \
-    --trunc=1 \
-    --seeds=0-31 \
-    --grid=4x2 \
-    --network=training-runs/00016-stylegan3-t-my_dataset-gpus1-batch16-gamma8.2/network-snapshot-000280.pkl
-```
-
-The output video will be saved as `lerp.mp4`.
