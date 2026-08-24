@@ -12,11 +12,11 @@
 
 ### References
 
-* [[Training Generative Adversarial Networks with Limited Data](https://arxiv.org/pdf/2006.06676)]
-* [[Synthetic Histology](https://github.com/jamesdolezal/synthetic-histology)]
-* [[NVlabs/stylegan2-ada-pytorch](https://github.com/NVlabs/stylegan2-ada-pytorch)]
-* [[StyleGAN2-ADA PyTorch Installation Guide](https://www.sub-brain.com/datait/stylegan2/)]
-* [[NVIDIA StyleGAN Versions](https://nvlabs.github.io/stylegan2/versions.html)]
+* [Training Generative Adversarial Networks with Limited Data](https://arxiv.org/pdf/2006.06676)]
+* [Synthetic Histology](https://github.com/jamesdolezal/synthetic-histology)]
+* [NVlabs/stylegan2-ada-pytorch](https://github.com/NVlabs/stylegan2-ada-pytorch)]
+* [StyleGAN2-ADA PyTorch Installation Guide](https://www.sub-brain.com/datait/stylegan2/)]
+* [NVIDIA StyleGAN Versions](https://nvlabs.github.io/stylegan2/versions.html)]
 
 ---
 
@@ -36,8 +36,8 @@
 
 ### References
 
-* [[Official StyleGAN3 Website & Code](https://nvlabs.github.io/stylegan3/)]
-* [[Assessing the Efficacy of StyleGAN 3 in Generating Realistic Medical Images with Limited Data Availability](https://www.researchgate.net/publication/381019071_Assessing_the_Efficacy_of_StyleGAN_3_in_Generating_Realistic_Medical_Images_with_Limited_Data_Availability)]
+* [Official StyleGAN3 Website & Code](https://nvlabs.github.io/stylegan3/)]
+* [Assessing the Efficacy of StyleGAN 3 in Generating Realistic Medical Images with Limited Data Availability](https://www.researchgate.net/publication/381019071_Assessing_the_Efficacy_of_StyleGAN_3_in_Generating_Realistic_Medical_Images_with_Limited_Data_Availability)]
 
 ---
 
