@@ -3,6 +3,7 @@
 ### Key Feature
 
 * **Limited Data:** Suitable for generating realistic images when only a limited amount of training data is available.
+* [NVIDIA StyleGAN Versions](https://nvlabs.github.io/stylegan2/versions.html)
 
 ---
 
@@ -16,7 +17,6 @@
 * [Synthetic Histology](https://github.com/jamesdolezal/synthetic-histology)
 * [NVlabs/stylegan2-ada-pytorch](https://github.com/NVlabs/stylegan2-ada-pytorch)
 * [StyleGAN2-ADA PyTorch Installation Guide](https://www.sub-brain.com/datait/stylegan2/)
-* [NVIDIA StyleGAN Versions](https://nvlabs.github.io/stylegan2/versions.html)
 ---
 
 ## StyleGAN3 (2021)
