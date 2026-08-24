@@ -61,6 +61,10 @@ python dataset_tool.py \
 
 # 2. Model Training
 
+## 2.1 Training
+
+Open Command Prompt (CMD) or Terminal, navigate to the StyleGAN3 directory, and enter the following command to start training:
+
 ```bash
 python train.py \
     --outdir=training-runs \
@@ -77,7 +81,7 @@ python train.py \
     --dlr=0.0020
 ```
 
-## 2.3 Resolve GPU Memory or Process Issues
+## 2.2 Resolve GPU Memory or Process Issues
 
 Clear the CUDA cache:
 
@@ -93,37 +97,37 @@ Terminate a specific Python processes:
 kill -9 python
 ```
 
-## 2.4 Calculate Metrics
+## 2.3 Calculate Metrics
 
-### FID
-
-Calculate the Fréchet Inception Distance (FID):
+Calculate the Fréchet Inception Distance (FID) and Inception Score (IS):
 
 ```bash
-python calc_metrics.py \
-    --network=training-runs/00016-stylegan3-t-my_dataset-gpus1-batch16-gamma8.2/network-snapshot-000280.pkl \
-    --metrics=fid50k_full \
-    --data=my_dataset.zip \
-    --gpus=1
-```
+import os
+import subprocess
+network_dir = "training-runs/00012-stylegan3-t-128_BF_Basophil-gpus1-batch32-gamma8"
+data = "128_BF_Basophil.zip"
+metrics = "fid50k_full,is50k"
+snaps = [
+    "000000", "000100", "000200", "000300", "000400",
+    "000500", "000600", "000700", "000800", "000900", "001000", "001100", "001200", "001300", "001400", "001500"
+]
+for snap in snaps:
+    network = os.path.join(network_dir, f"network-snapshot-{snap}.pkl")
+    cmd = [
+        "python", "calc_metrics.py",
+        f"--network={network}",
+        f"--metrics={metrics}",
+        f"--data={data}",
+        "--gpus=1"
+    ]
+    print(f"\nRunning: {' '.join(cmd)}")
+    subprocess.run(cmd, check=True)
 
-### Inception Score
-
-Calculate the Inception Score (IS):
-
-```bash
-python calc_metrics.py \
-    --network=training-runs/00002-stylegan3-t-dataset_16-gpus1-batch32-gamma8/network-snapshot-000300.pkl \
-    --metrics=is50k \
-    --data=my_dataset.zip \
-    --gpus=1
 ```
 
 ---
 
-# 3. Image and Video Generation
-
-## 3.1 Generate Images
+# 3. Generate Images
 
 Generate images using a trained checkpoint:
 
