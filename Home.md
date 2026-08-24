@@ -1,1 +1,1 @@
-Welcome to the stylegan3 wiki!
+* [How to Training Model]()
