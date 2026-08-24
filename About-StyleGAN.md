@@ -12,7 +12,6 @@ GANs consist of two neural networks that work together:
 * **Limited Data:** Suitable for generating realistic images when only a limited amount of training data is available.
 
 ### Version Overview
-* [NVIDIA StyleGAN Versions](https://nvlabs.github.io/stylegan2/versions.html)
 
 | Version           | Year | Main Feature                                 |
 | ----------------- | ---: | -------------------------------------------- |
@@ -20,6 +19,8 @@ GANs consist of two neural networks that work together:
 | **StyleGAN2**     | 2020 | Improved image quality and reduced artifacts |
 | **StyleGAN2-ADA** | 2020 | Adaptive augmentation for limited datasets   |
 | **StyleGAN3**     | 2021 | Alias-free image generation                  |
+
+[NVIDIA StyleGAN Versions](https://nvlabs.github.io/stylegan2/versions.html)
 ---
 
 ## StyleGAN2-ADA (2020)
