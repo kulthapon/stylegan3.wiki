@@ -12,7 +12,7 @@
 
 ### References
 
-* [Training Generative Adversarial Networks with Limited Data](https://arxiv.org/pdf/2006.06676)]
+* [Training Generative Adversarial Networks with Limited Data (https://arxiv.org/pdf/2006.06676)]
 * [Synthetic Histology](https://github.com/jamesdolezal/synthetic-histology)]
 * [NVlabs/stylegan2-ada-pytorch](https://github.com/NVlabs/stylegan2-ada-pytorch)]
 * [StyleGAN2-ADA PyTorch Installation Guide](https://www.sub-brain.com/datait/stylegan2/)]
