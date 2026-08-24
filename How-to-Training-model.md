@@ -1,4 +1,6 @@
-# 1. Create an Image Directory
+# 1. Image Preparation
+
+## 1.1 Create an Image Directory
 
 Create a directory named `my_images` and place the training images inside:
 
@@ -6,7 +8,7 @@ Create a directory named `my_images` and place the training images inside:
 mkdir my_images
 ```
 
-### 2. Resize Images to a Power-of-Two Resolution
+## 1.2 Resize Images to a Power-of-Two Resolution
 
 Create a directory for the resized images:
 
@@ -45,7 +47,7 @@ for f in os.listdir(src):
 
 Press `Ctrl+Z` to exit the Python interactive shell.
 
-### 3. Convert the Dataset to ZIP Format
+## 1.3 Convert the Dataset to ZIP Format
 
 Convert the resized images into the dataset format required by StyleGAN3:
 
@@ -55,11 +57,13 @@ python dataset_tool.py \
     --dest=my_dataset.zip
 ```
 
-### 4. Train the Model
+---
 
-#### Quick Training Test
+# 2. Model Training
 
-Use the following command to verify that the training configuration works:
+## 2.1 Quick Training Test
+
+Use the following command to verify that the training configuration works correctly:
 
 ```bash
 python train.py \
@@ -73,9 +77,9 @@ python train.py \
     --metrics=None
 ```
 
-#### Full Training
+## 2.2 Full Training
 
-For full training:
+For full model training:
 
 ```bash
 python train.py \
@@ -93,7 +97,7 @@ python train.py \
     --dlr=0.0020
 ```
 
-### 5. Resolve GPU Memory or Process Issues
+## 2.3 Resolve GPU Memory or Process Issues
 
 Clear the CUDA cache:
 
@@ -117,7 +121,7 @@ kill -9 22636
 
 Replace `22636` with the actual process ID (PID).
 
-### 6. Resume Training from a Previous Checkpoint
+## 2.4 Resume Training from a Previous Checkpoint
 
 To continue training from an existing checkpoint:
 
@@ -135,9 +139,9 @@ python train.py \
     --snap=1
 ```
 
-### 7. Calculate Metrics
+## 2.5 Calculate Metrics
 
-#### FID
+### FID
 
 Calculate the Fréchet Inception Distance (FID):
 
@@ -149,7 +153,7 @@ python calc_metrics.py \
     --gpus=1
 ```
 
-#### Inception Score
+### Inception Score
 
 Calculate the Inception Score (IS):
 
@@ -161,7 +165,11 @@ python calc_metrics.py \
     --gpus=1
 ```
 
-### 8. Generate Images
+---
+
+# 3. Image and Video Generation
+
+## 3.1 Generate Images
 
 Generate images using a trained checkpoint:
 
@@ -174,7 +182,7 @@ python gen_images.py \
 
 The generated images will be saved in the `out` directory.
 
-### 9. Generate a Video
+## 3.2 Generate a Video
 
 Generate an interpolation video using a trained checkpoint:
 
