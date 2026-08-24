@@ -1,13 +1,4 @@
-## Environment
-
-* Ubuntu 18.04
-* `touch` (GNU coreutils) 8.28
-* CUDA Compilation Tools, Release 11.1
-* `g++` 7.5.0
-
-## Preparing Images for Training
-
-### 1. Create an Image Directory
+# 1. Create an Image Directory
 
 Create a directory named `my_images` and place the training images inside:
 
